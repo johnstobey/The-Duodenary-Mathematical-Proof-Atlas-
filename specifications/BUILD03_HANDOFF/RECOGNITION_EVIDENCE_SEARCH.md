@@ -1,0 +1,104 @@
+# Recognition evidence search — Article 7 discharge
+
+Date: 2026-11-28 · Agent: jjcav84/Devin
+
+## Obligation
+
+CONSTITUTION Article 7: the reported YouTube 'alien math' → Z/12Z
+recognition is central to the project chronology, but the original
+clip/date is an evidence-search obligation. `DISCOVERY_RECORD.md`:
+"During a YouTube discussion, 'alien math' prompted the immediate
+recognition of a Z/12Z generative mathematical topology. Locate actual
+video, clip time, original wording, earliest dated investigator record.
+Do not fabricate missing dates or transcript."
+
+This document records what the search established, what is verified,
+and what remains investigator-dependent. Nothing below is fabricated;
+candidates are marked as candidates.
+
+## Verified timeline anchors (tool-verified this session)
+
+| Date | Artifact | Evidence |
+|---|---|---|
+| 2026-10-02 | `I have come to behold its beauty .txt` — Phaedrus report by @JT in `alien-math-decoded` | file header: "Oct 2, 2026 · @JT" |
+| 2026-10-09 04:28 | Wes Roth, *"OpenAI's 'Alien Math' Is Freaking People Out"* (34 min) | multiple independent trackers (getrundown, gridvids, trari); 1,827 comments day one (~5× channel baseline), 189k views |
+| 2026-10-16 | `johnstobey/alien-math-decoded` repo created | GitHub API `createdAt: 2026-10-16T21:24:08Z` |
+| 2026-10-16 | `PRIMARY_SOURCE_CITATIONS.md` header date | file content |
+| 2026-10-31 | DPA-FRONTIER-01 registry | DISCOVERY_RECORD.md |
+
+**Ordering consequence:** the investigator's twelvefold structure was
+articulated *before* the alien-math coverage wave — the Phaedrus
+report predates the viral video by a week. The recognition event
+therefore sits in a plausible window of **2026-10-09 → 2026-10-16**,
+consistent with "recognition concerning OpenAI's 'alien math'
+terminology" in the discovery record.
+
+## What 'alien math' refers to (public record)
+
+OpenAI released hundreds of mathematical manuscripts (372+ results in
+the initial wave, incl. high-profile results such as a proof of the
+unique games conjecture) from an unreleased internal reasoning model —
+published at `github.com/openai/math` and announced at
+`openai.com/index/sharing-ai-progress-in-mathematics/`. Scott Aaronson
+called it the "Mathocalypse"; a group of mathematicians formed the
+Association for Human Mathematics in response. The coverage discourse
+framed the proofs as "alien" — correct but produced by non-human
+lines of reasoning. OpenAI's own essay *An Alien Mind* (Jakub
+Pachocki) is part of this discourse.
+
+## Candidate artifacts for the original clip
+
+Ordered by prominence in the October 2026 coverage wave. **None is
+confirmed as the recognition trigger** — confirmation requires the
+investigator's record or testimony.
+
+1. **Wes Roth — "OpenAI's 'Alien Math' Is Freaking People Out"**
+   (2026-10-09, 34 min, `youtube.com/watch?v=rxpV3QLV-pg` per
+   trackers) — the dominant discussion artifact of the wave; chapters
+   include "Alien Proofs" at ~7:00.
+2. **Wes Roth's earlier upload covering the release itself** —
+   referenced in coverage of the follow-up ("Roth's earlier upload
+   covered a release of mathematical manuscripts"). Date/title not
+   confirmed here.
+3. **"Alien Technology Just Arrived"** (`youtube.com/watch?v=
+   bEjwo1yUK8c`) — coverage of the October release ("On a single
+   night in October, the AI released solutions to hundreds of open
+   math problems").
+4. Other October-2026 commentary channels covering the same release.
+
+## What the recognition recognized (in-repo record)
+
+From `I have come to behold its beauty .txt` (verbatim): the structure
+is "four crossed with three, twelve positions without remainder, seven
+relations of which three bear strain, one circuit travelled in two
+directions, a fixed point that does not move under pressure, and poles
+intelligible only together" — with Hestia remaining alone in the house
+of the gods while the twelve lead the procession (the fixed anchor).
+
+Structural kinship with project artifacts (correspondence, not
+asserted identity): the interchange's `aries_zero`/`cancer_zero`
+anchors ↔ the fixed-point; the ring-memory aspect set (opposition Δ6,
+square Δ3/9, trine Δ4/8, sextile Δ2/10, semisextile Δ1/11, quincunx
+Δ5/7) ↔ seven relations, the first three being the strained
+distances in the Phaedrus reading.
+
+## Investigator-dependent items (cannot close without testimony)
+
+- The exact video and clip time of the recognition event
+- The exact date/time of recognition within 2026-10-09 → 2026-10-16
+- The original wording of the recognition (earliest dated investigator
+  record)
+- Whether any contemporaneous note/log exists (chat logs, browser
+  history, handwritten notes)
+
+## Honest limits
+
+- Web sources used here are secondary trackers and summaries; the
+  primary YouTube artifacts themselves were not fetched (no transcript
+  verification).
+- The structural kinship noted above is the project's own acausal
+  correspondence question (Article 8) — the recognition's *priority*
+  claim (Article 7) stands or falls on chronology evidence, not on
+  structural merit.
+- Nothing in this search falsifies or confirms the recognition event;
+  it narrows the window and enumerates the candidates.
