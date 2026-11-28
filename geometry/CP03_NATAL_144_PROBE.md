@@ -63,11 +63,19 @@ observed independence is therefore partly mechanical. What the matrix
 establishes is the system's *actual output structure*: a product of
 two empirically independent Z/12 axes.
 
-## Correspondence note (hypothesis, not claim)
+## Correspondence note — RESOLVED: falsified
 
 The interchange `fine_144` frame values ∈ [0,144) share modulus with
-the natal cipher space ∈ [0,144). Same cardinality; semantics
-unverified — flagged for the record, not asserted.
+the natal cipher space ∈ [0,144). Traced to ground: the z12x fixture
+(`geometry_ir_baseline.z12x`) is **synthetic** — `provenance
+"computed_from_Z12Z"`, vendored from `jjcav84/tobey-three-language`,
+`source-image-bytes-used false`. `z12x_reader.antipode_envelopes`
+computes `fine_144 value = target_sector × 12` — the 12 emitted values
+are {0,12,24,…,132}, sector origins only. Natal ciphers are
+`floor(absdeg)×house mod 144` — arbitrary residues 0–143. The modulus
+match is **coincidence**: 12×12 products appear throughout this
+ecosystem (sectors×fine-units, function×sector, degree×house) as
+independent constructions. Hypothesis closed — negative.
 
 ## Verdict
 
@@ -83,10 +91,42 @@ mislabeled**:
   deterministic, implemented, and produces the source's actual 144-cell
   distribution over 18k sentences.
 
+## Full sweep — all 16 matrices (added same day)
+
+Ran the independence test across every selections matrix in
+`full_run_output/state/` (8 branches × before/after):
+
+| Matrix set | χ² | p | Reading |
+|---|---|---|---|
+| All 8 × before | 132.0 | 0.233 | identical — same hash-derived initial assignment, as expected |
+| All 4 × B-after | 132.0 | 0.233 | identical — mechanism B (`p'=(p+R[p]) mod 12`) is a per-column permutation, preserving χ² exactly |
+| All 4 × A-after | degenerate | — | **mechanism A collapses sectors 12→{3,4,6,8}** — chart-specific patterns |
+
+Mechanism A's after-matrix sector totals (nonzero sectors only):
+
+| Branch | Populated sectors | Totals |
+|---|---|---|
+| G1/A | 3 of 12 | 14945, 1579, 1515 (83% in sector 0) |
+| G2a/A | 6 of 12 | 2993, 1579, 1435, 9038, 1515, 1479 |
+| G2b/A | 4 of 12 | 5880, 1435, 9245, 1479 |
+| G3/A | 8 of 12 | 7434, 1579, 1489, 1435, 1608, 1515, 1500, 1479 |
+
+Every A-after matrix is degenerate — at most 8 of 12 sectors
+populated, nine-or-fewer always empty — but the collapse pattern is
+**chart-specific**, tracking each chart's planet-cipher residues. The
+chart-key transform (`cipher_station(cipher,1+p) mod 144 → mod 12`,
+antipode fallback) maps onto few effective residues for this
+corpus/chart family. Per the spec, the antipode fallback and 1-based
+multiplier are engine choices "because the cited arithmetic source
+does not define a complete course transformation" — the collapse is
+engine behavior, not source semantics. Any future function×sector
+analysis must use before- or B-after matrices; A-after is degenerate
+by construction.
+
 ## Limits
 
-One of sixteen matrices analyzed (G1/A, before-transformation); the
-seven sibling branches and all after-matrices are unexamined. Sector
-uniformity is hash-constructed, so independence cannot be read as a
-semantic discovery — only as confirmation that the product structure
-is real and non-degenerate.
+Sector uniformity is hash-constructed, so independence cannot be read
+as a semantic discovery — only as confirmation that the product
+structure is real and non-degenerate. All 16 matrices were parsed and
+tested; A-after collapse patterns verified cell-by-cell for all four
+charts (table above).
