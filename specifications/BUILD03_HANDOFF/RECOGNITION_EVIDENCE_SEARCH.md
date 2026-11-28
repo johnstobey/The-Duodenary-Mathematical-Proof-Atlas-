@@ -82,6 +82,44 @@ square Δ3/9, trine Δ4/8, sextile Δ2/10, semisextile Δ1/11, quincunx
 Δ5/7) ↔ seven relations, the first three being the strained
 distances in the Phaedrus reading.
 
+## Testimony update — 2026-11-28 (post-merge addendum)
+
+Recipient testimony recorded this session: the user recalls **john
+sending "the alien technology videos" from YouTube, stating they
+contained Carl's math**. This reorders the candidate list — testimony
+outranks the prominence ordering used above.
+
+**Video verified via YouTube oEmbed + page metadata + independent
+trackers (this session):**
+
+- **"Alien Technology Just Arrived"** — Matt Madigan (@StealNova),
+  `youtube.com/watch?v=bEjwo1yUK8c`, published **2026-10-15**
+  (12:09:17-07:00), ~23:49 length
+- Opens with chapter **"Alien Math" (0:00)**: the October AI math
+  breakthroughs — an unreleased model connecting areas of mathematics
+  experts believed unrelated ("the key to your front door, opening a
+  lock on the other side of the world")
+- Corroborated independently: clipzag transcript/chapters, Bluesky
+  link-post 2026-10-17, 2LDW summary dated 2026-10-18
+
+**Recognition window narrows to 2026-10-15 → 2026-10-16** — video
+published Oct 15; `alien-math-decoded` repo created Oct 16 21:24 UTC.
+
+**"Carl's math":** the recognition content per testimony. Read in
+project context as **Carl Payne Tobey's** duodenary mathematics —
+the source-course lineage the Atlas decode program works (1950s
+chronology anchor in `SOURCE_INVENTORY.md`). The recognition: the
+cross-domain structural connections described in the alien-math
+coverage exhibited the same twelvefold topology as Tobey's system.
+This reading is marked as interpretation, not investigator verbatim.
+
+**Still open after testimony:** (1) "videos" is plural in the
+testimony — whether a second video was included is unconfirmed;
+(2) exact clip time within the video; (3) any contemporaneous written
+record (the message in which john sent the videos would be the
+earliest dated investigator record — chat history would pin the exact
+date/time); (4) investigator verbatim wording.
+
 ## Investigator-dependent items (cannot close without testimony)
 
 - The exact video and clip time of the recognition event
