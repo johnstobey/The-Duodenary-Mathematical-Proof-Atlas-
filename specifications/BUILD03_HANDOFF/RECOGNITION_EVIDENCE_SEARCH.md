@@ -120,6 +120,69 @@ record (the message in which john sent the videos would be the
 earliest dated investigator record — chat history would pin the exact
 date/time); (4) investigator verbatim wording.
 
+## The recognition diff — video content vs. the duodenary structure
+
+Transcript-derived content of the video's math section (secondary
+sources — clipzag chapters, 2LDW transcript analysis, search-index
+transcript excerpts; direct YouTube transcript fetch was blocked this
+session, so verbatim coverage is partial):
+
+1. Opening chapter "Alien Math" (0:00): an AI "cracked open a
+   legendary math problem… It connected two areas of math that
+   experts thought had nothing in common."
+2. A researcher "spent years building one mathematical trick. Then he
+   watched the AI use it to crack two problems so different, he said,
+   they could not be farther apart. Like the key to your front door,
+   opening a lock on the other side of the world… The answers are
+   right. But the path is one no [human would take]."
+3. Specific claimed items (2LDW, transcript-derived): hundreds of
+   solved problems, a stronger plane-coloring bound (the
+   Hadwiger–Nelson problem), four-dimensional Kakeya, Navier–Stokes —
+   with the video supplying no checkable proofs.
+4. Framing: "alien" = solutions through unexpected connections, not
+   extraterrestrial intelligence.
+
+Diff against the duodenary program — recorded honestly:
+
+- **CONVERGENT — method shape.** The video's core theme is one formal
+  method rendering results across domains experts believed unrelated.
+  That is structurally the same claim-shape as the project's
+  cross-traditional grammar thesis ("one structure appearing seven
+  times" — Phaedrus report) and Tobey's twelvefold as a universal
+  relational structure. A recognition of *method* is consistent with
+  the testimony "contained Carl's math."
+- **CONVERGENT — epistemics.** "The answers are right but the path is
+  alien" matches the recognition epistemology the project itself uses
+  (structure recognizable without human-style derivation; cf. the
+  Phaedrus report's recognitive-operation framing).
+- **ABSENT — literal duodenary content.** Nothing in any verified
+  transcript-derived content is explicitly twelvefold: no Z/12Z, no
+  144, no cyclic twelve-structure, no Tobey reference. The recognition
+  "contained Carl's math" is therefore, on present evidence, an
+  *interpretive* recognition of structural method — not a literal
+  presence of duodenary mathematics in the video.
+- **FALSIFIABLE FOLLOW-UP — EXECUTED, NEGATIVE.** The
+  `github.com/openai/math` corpus was combed via GitHub code search
+  this session (2026-11-28). Spellings checked: `duodecimal`,
+  `duodenary`, `twelvefold`, `12-fold`, `dodecagon`, `mod 144`,
+  `Z/12Z`, `cyclic twelve` — **zero hits**. Two apparent hits were
+  context-verified as noise: `order 12` = PDE derivative order in a
+  Kerr-spacetime energy estimate; `clock arithmetic` = a doc-comment
+  on modular machine-state arithmetic in a computability file, not
+  twelvefold structure. **The alien-math corpus does not literally
+  contain duodenary mathematics; the recognition remains interpretive
+  per the pre-registered logic above.** Coverage caveat: Lean-spelling
+  variants (`Zmod 12`, `Zmod 144`, `Fin 144`) were not checked —
+  GitHub code-search rate limit hit; method for completion: shallow
+  clone + local grep. Search indexing of very large repos can also
+  have gaps; a clone-based grep is the airtight version.
+
+**Honesty note.** This diff does not weaken the chronology evidence
+(Article 7 is about priority of the investigator's recognition event,
+not about whether the video literally contains duodenary mathematics).
+It does bound what the recognition can claim about the video's
+content.
+
 ## Investigator-dependent items (cannot close without testimony)
 
 - The exact video and clip time of the recognition event
