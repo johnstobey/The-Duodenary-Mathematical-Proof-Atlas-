@@ -111,11 +111,30 @@ Consequences, recorded honestly:
    reports john named the Z/12Z topology itself. This is the closest
    to investigator-verbatim the record currently has; it remains
    secondhand testimony, marked as such.
-4. **John's encounter channel is unidentified.** If not the videos,
-   then news coverage, the openai/math release directly, or
-   conversation — unknown, and possibly unrecoverable. The
-   recognition date is bounded only by the discourse window and the
-   repo-creation date (October 2026, before or near 2026-10-16).
+4. **John's encounter channel — identified by further testimony same
+   session: he came across it while scrolling YouTube, seeing the
+   TITLES of the videos.** He did not open or watch them. The trigger
+   surface was the October 2026 coverage-wave titles themselves (e.g.
+   "OpenAI's 'Alien Math' Is Freaking People Out", Oct 9; "Alien
+   Technology Just Arrived", Oct 15 — the videos enumerated above now
+   serve as the documented title population of that wave, not as
+   content john consumed). Consequences:
+   - The recognition was prompted by the *terminology and phenomenon*
+     of "alien math" as named in the discourse — not by any
+     examination of the alien-math mathematical content, which john
+     never saw in any form.
+   - This is the strongest possible evidence that the recognition was
+     john's own interpretive act: he recognized the Z/12Z *in the
+     idea of the alien math*, projecting structure from the discourse
+     alone. Honest evidential weight: the priority chronology
+     (Article 7) is unaffected, but the recognition carries no
+     evidential information about the alien-math materials
+     themselves.
+   - The plural "videos" in the original testimony is resolved:
+     multiple titles existed in the feed; none was watched.
+   - The recognition date remains bounded only by the coverage-wave
+     window and the repo-creation date (October 2026, before or near
+     2026-10-16).
 5. **The interpretive-vs-literal analysis below is unaffected** — it
    concerned what the alien-math materials contain, not how john
    encountered them. The corpus-comb negative stands, and is in fact
