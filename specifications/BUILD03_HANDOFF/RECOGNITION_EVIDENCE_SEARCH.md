@@ -82,6 +82,47 @@ square Δ3/9, trine Δ4/8, sextile Δ2/10, semisextile Δ1/11, quincunx
 Δ5/7) ↔ seven relations, the first three being the strained
 distances in the Phaedrus reading.
 
+## Testimony correction — 2026-11-28 (supersedes framing below)
+
+Correction received from the same witness later in the same session.
+Per project policy the original testimony and its derived analysis are
+retained below as correction history; this block is authoritative.
+
+**Corrected testimony:** the exchange was **in person, not a message.
+John asked the witness whether they had heard about the alien math,
+and said he recognized the Z/12Z in it. John did not watch the
+videos.**
+
+Consequences, recorded honestly:
+
+1. **No message artifact exists.** The search for "the original
+   message" is closed — there is nothing to find. The earliest dated
+   investigator records remain the repo artifacts themselves
+   (`alien-math-decoded` created 2026-10-16; the Phaedrus report
+   dated 2026-10-02).
+2. **The video is NOT the recognition trigger.** "Alien Technology
+   Just Arrived" reverts from primary candidate to coverage-wave
+   artifact — relevant context for what "alien math" meant in October
+   2026, but not evidence about john's recognition event. The
+   earlier elevation of this video based on the first testimony was
+   wrong and is corrected here.
+3. **The recognition content is now witness-reported as specific:
+   "the Z/12Z."** Not a generic structural resemblance — the witness
+   reports john named the Z/12Z topology itself. This is the closest
+   to investigator-verbatim the record currently has; it remains
+   secondhand testimony, marked as such.
+4. **John's encounter channel is unidentified.** If not the videos,
+   then news coverage, the openai/math release directly, or
+   conversation — unknown, and possibly unrecoverable. The
+   recognition date is bounded only by the discourse window and the
+   repo-creation date (October 2026, before or near 2026-10-16).
+5. **The interpretive-vs-literal analysis below is unaffected** — it
+   concerned what the alien-math materials contain, not how john
+   encountered them. The corpus-comb negative stands, and is in fact
+   consistent with the corrected testimony: the recognition was
+   john's interpretive act on reports of the alien math, whatever the
+   channel.
+
 ## Testimony update — 2026-11-28 (post-merge addendum)
 
 Recipient testimony recorded this session: the user recalls **john
