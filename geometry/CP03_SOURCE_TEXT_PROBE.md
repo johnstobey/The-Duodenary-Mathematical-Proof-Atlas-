@@ -79,3 +79,11 @@ Per CONSTITUTION Article 7, the only untested channel is **external
 recognition material** — the reported "alien math" source (e.g. the
 YouTube clip whose date/provenance is unverified). Nothing local can
 change the verdict above; only genuinely external evidence could.
+
+**Follow-up (same day):** `geometry/CP03_NATAL_144_PROBE.md` mined the
+natal pipeline outputs and identified what the source's actual
+12×12 = 144 structure is: **function(12) × sector(12)** — a real
+product of two empirically independent Z/12 axes (χ² p=0.233 on the
+G1/A matrix), with mod-144 cipher arithmetic underneath. The `(k,h)`
+product shape is structurally faithful; axis-2's source-supported
+semantics is linguistic function, not hue.
