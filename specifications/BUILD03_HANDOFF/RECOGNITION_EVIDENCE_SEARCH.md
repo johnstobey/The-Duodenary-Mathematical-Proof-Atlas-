@@ -132,9 +132,15 @@ Consequences, recorded honestly:
      themselves.
    - The plural "videos" in the original testimony is resolved:
      multiple titles existed in the feed; none was watched.
-   - The recognition date remains bounded only by the coverage-wave
-     window and the repo-creation date (October 2026, before or near
-     2026-10-16).
+   - The recognition date — final witness pin, same session: the
+     exchange happened **the same week the videos appeared and before
+     the repository was created**. Window: the coverage-wave week
+     (2026-10-09 → 10-15) through `alien-math-decoded`'s creation
+     (2026-10-16 21:24 UTC). If the Oct-15-published title was among
+     those seen — consistent with its prominence in the wave — the
+     window tightens to **2026-10-15/16**. This is the closest dating
+     the evidence supports; it is recorded as the recognition date
+     bound.
 5. **The interpretive-vs-literal analysis below is unaffected** — it
    concerned what the alien-math materials contain, not how john
    encountered them. The corpus-comb negative stands, and is in fact
