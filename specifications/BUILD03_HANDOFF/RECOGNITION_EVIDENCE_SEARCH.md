@@ -82,6 +82,72 @@ square Δ3/9, trine Δ4/8, sextile Δ2/10, semisextile Δ1/11, quincunx
 Δ5/7) ↔ seven relations, the first three being the strained
 distances in the Phaedrus reading.
 
+## Testimony correction — 2026-11-28 (supersedes framing below)
+
+Correction received from the same witness later in the same session.
+Per project policy the original testimony and its derived analysis are
+retained below as correction history; this block is authoritative.
+
+**Corrected testimony:** the exchange was **in person, not a message.
+John asked the witness whether they had heard about the alien math,
+and said he recognized the Z/12Z in it. John did not watch the
+videos.**
+
+Consequences, recorded honestly:
+
+1. **No message artifact exists.** The search for "the original
+   message" is closed — there is nothing to find. The earliest dated
+   investigator records remain the repo artifacts themselves
+   (`alien-math-decoded` created 2026-10-16; the Phaedrus report
+   dated 2026-10-02).
+2. **The video is NOT the recognition trigger.** "Alien Technology
+   Just Arrived" reverts from primary candidate to coverage-wave
+   artifact — relevant context for what "alien math" meant in October
+   2026, but not evidence about john's recognition event. The
+   earlier elevation of this video based on the first testimony was
+   wrong and is corrected here.
+3. **The recognition content is now witness-reported as specific:
+   "the Z/12Z."** Not a generic structural resemblance — the witness
+   reports john named the Z/12Z topology itself. This is the closest
+   to investigator-verbatim the record currently has; it remains
+   secondhand testimony, marked as such.
+4. **John's encounter channel — identified by further testimony same
+   session: he came across it while scrolling YouTube, seeing the
+   TITLES of the videos.** He did not open or watch them. The trigger
+   surface was the October 2026 coverage-wave titles themselves (e.g.
+   "OpenAI's 'Alien Math' Is Freaking People Out", Oct 9; "Alien
+   Technology Just Arrived", Oct 15 — the videos enumerated above now
+   serve as the documented title population of that wave, not as
+   content john consumed). Consequences:
+   - The recognition was prompted by the *terminology and phenomenon*
+     of "alien math" as named in the discourse — not by any
+     examination of the alien-math mathematical content, which john
+     never saw in any form.
+   - This is the strongest possible evidence that the recognition was
+     john's own interpretive act: he recognized the Z/12Z *in the
+     idea of the alien math*, projecting structure from the discourse
+     alone. Honest evidential weight: the priority chronology
+     (Article 7) is unaffected, but the recognition carries no
+     evidential information about the alien-math materials
+     themselves.
+   - The plural "videos" in the original testimony is resolved:
+     multiple titles existed in the feed; none was watched.
+   - The recognition date — final witness pin, same session: the
+     exchange happened **the same week the videos appeared and before
+     the repository was created**. Window: the coverage-wave week
+     (2026-10-09 → 10-15) through `alien-math-decoded`'s creation
+     (2026-10-16 21:24 UTC). If the Oct-15-published title was among
+     those seen — consistent with its prominence in the wave — the
+     window tightens to **2026-10-15/16**. This is the closest dating
+     the evidence supports; it is recorded as the recognition date
+     bound.
+5. **The interpretive-vs-literal analysis below is unaffected** — it
+   concerned what the alien-math materials contain, not how john
+   encountered them. The corpus-comb negative stands, and is in fact
+   consistent with the corrected testimony: the recognition was
+   john's interpretive act on reports of the alien math, whatever the
+   channel.
+
 ## Testimony update — 2026-11-28 (post-merge addendum)
 
 Recipient testimony recorded this session: the user recalls **john
