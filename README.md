@@ -42,3 +42,11 @@ python scripts/roadmap.py
 The obligation runner executes registered local proof targets and saves real exit codes, expected symbols and logs. It returns a blocked result for an unregistered source/research task. New proofs require actual Lean source and an axiom audit before a task becomes kernel verified. The queue's “runnable” flag means its next source/audit action is available, not that an open conjecture is solved automatically.
 
 The pinned primary inventory contains 721 manuscripts in 373 families. Proof-source availability, formalization metadata and independent verification remain separate. See [catalogue reconciliation](registry/external/openai/RECONCILIATION.json), [Machine reconciliation](registry/reconciliation/MACHINE_RECONCILIATION.json), and the [execution target registry](registry/execution_targets.json). The first published version is tagged `dpa-v0.1.0`; successive releases retain exact verification scope.
+
+
+<!-- GI-SYNC-01:PORTFOLIO:v1 -->
+## GI-SYNC-01 reconciliation
+Preserve existing documented repository scope and interfaces.
+Existing documented accomplishments remain within their original verification and acceptance scope.
+See GI-SYNC-01.md for integration boundaries.
+<!-- GI-SYNC-01:PORTFOLIO:END -->
