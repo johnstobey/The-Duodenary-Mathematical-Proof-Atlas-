@@ -1,0 +1,36 @@
+{
+  "disposition": "finite carrier closure and authenticated encryption round-trip; no independent security claim for geometry",
+  "geometry_checks": {
+    "source_git_blob": 5,
+    "registry_exact": 1,
+    "square_triangle_crt": 12,
+    "unique_incidence": 12,
+    "full_product_bijection": 1,
+    "inverse_address": 144,
+    "native_typed_forward": 144,
+    "native_typed_inverse": 144,
+    "closed_product_axis": 2,
+    "reciprocal_axis_return": 2
+  },
+  "geometry_total": 467,
+  "unique_addresses": 144,
+  "unique_derived_keys_in_run": 144,
+  "adversarial_controls": {
+    "wrong_key": "REJECTED",
+    "missing_sector": "REJECTED",
+    "extra_sector": "REJECTED",
+    "bit_flip": "REJECTED",
+    "bit_flip_with_recomputed_public_digest": "REJECTED",
+    "sector_swap_with_recomputed_digests": "REJECTED",
+    "header_tamper": "REJECTED",
+    "truncated_sector_with_recomputed_digest": "REJECTED",
+    "declared_size_tamper": "REJECTED"
+  },
+  "archive_exact_byte_match": true,
+  "zip_integrity": true,
+  "plaintext_bytes": 9990036,
+  "ciphertext_bytes": 9994068,
+  "authenticated_cipher": "AES-256-GCM",
+  "key_derivation": "HKDF-SHA256",
+  "native_kernel_registry": "48 authenticated operations, selected incidence/angle operations executed"
+}

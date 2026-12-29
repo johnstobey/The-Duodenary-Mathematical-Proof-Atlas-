@@ -1,0 +1,59 @@
+{
+  "header": {
+    "format": "DUO-CRYPT-01/v1",
+    "geometry": "CRT(4,3)/square-first/observer-shift/reciprocal-product-v1",
+    "packet_id": "1eaefbee2c1627b206ea10d825c21118c89f352a024dede052e0771a69c1576c",
+    "size": 9990036,
+    "cells": 144
+  },
+  "sectors": {
+    "sector-00.enc": {
+      "sha256": "bc66e802159622d5ec0d968c6b11d0d733ea27fac8536973d694767d831171cc",
+      "length": 832839
+    },
+    "sector-01.enc": {
+      "sha256": "e77bc46d9a77b83d32af7d5e0daeb4a53ffee3480948bcb964fdad6eb4e4a159",
+      "length": 832839
+    },
+    "sector-02.enc": {
+      "sha256": "8ce289edba19200254af76d1adf96933d3f298ef484fe1b7bd775dc48138b085",
+      "length": 832839
+    },
+    "sector-03.enc": {
+      "sha256": "b743ac0c750cb3490e4afdaaea727286513dab84b71e3aece86243b34f1b0c0b",
+      "length": 832839
+    },
+    "sector-04.enc": {
+      "sha256": "385ea418e0d5ad5f2b5616043413116f2b8444a91ea3160c27c028f1ee565cff",
+      "length": 832839
+    },
+    "sector-05.enc": {
+      "sha256": "21f516ae94536616b91f83d3b05f4c157b534826cc4d884bd0fc9a8d84eb4b7c",
+      "length": 832839
+    },
+    "sector-06.enc": {
+      "sha256": "138d73a6b6b89e8136a3791eb2c6f65e05bde9809b241c3da6b1189c88bda52d",
+      "length": 832839
+    },
+    "sector-07.enc": {
+      "sha256": "18d4172ebaf2ce3b338e39ecbfd93943e219cc1e4c3cce3f661df1026ff56ab9",
+      "length": 832839
+    },
+    "sector-08.enc": {
+      "sha256": "00b370cb09d155cd7c6a20988884757f6fe4470398f03faf9ea081cd1001b374",
+      "length": 832839
+    },
+    "sector-09.enc": {
+      "sha256": "e887ec5190df26f44f950ea25cd0778e85b2fbc8366f58e4bca59f3f5c682c09",
+      "length": 832839
+    },
+    "sector-10.enc": {
+      "sha256": "e9a144e5c0de717735262e8e1f1eeff54f804f8040403e4730a413afc621dc62",
+      "length": 832839
+    },
+    "sector-11.enc": {
+      "sha256": "4af393181342b61dc8dd4d457ccc04c9e2661a842407b7121999698a61423dad",
+      "length": 832839
+    }
+  }
+}
