@@ -1,6 +1,6 @@
 # Atlas queue status — generated snapshot
 
-Generated: 2026-12-31 19:55 UTC by `scripts/queue_status.py` — do not edit by hand;
+Generated: 2027-01-01 07:03 UTC by `scripts/queue_status.py` — do not edit by hand;
 regenerate with `python3 scripts/queue_status.py --write`.
 States follow the CP-06 protocol (OPEN→CLAIMED→IN PROGRESS→VERIFY→ACCEPTED);
 dependency edges parsed by `scripts/check_issue_deps.py` (same rules as CI).
